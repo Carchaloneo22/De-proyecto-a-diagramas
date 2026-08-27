@@ -57,6 +57,18 @@ npx skills add tt-a1i/archify -g
 
 [Proof Lab](https://tt-a1i.github.io/archify/gallery.html) 收录全部 11 个仓库内场景、JSON 源、命名视图和校验回执。
 
+## 按照你要说明的问题来选择
+
+先选择目标，复制 Prompt，然后[安装 Archify](#快速开始)，并打开对应的已验证示例。
+
+| 你的目标 | 模式 | 可复制的 Prompt | 已验证示例 |
+|---|---|---|---|
+| 说明代码仓库或系统如何组成并协作 | `architecture` | `使用 archify 梳理这个仓库的运行时架构。` | [生产部署架构](https://tt-a1i.github.io/archify/gallery/artifacts/production-deployment.architecture.html) |
+| 展示 Agent 或运维流程，包括决策和交接 | `workflow` | `使用 archify 梳理这个 Agent 工作流，包括审批、分支和重试。` | [Agent 工具调用工作流](https://tt-a1i.github.io/archify/gallery/artifacts/agent-tool-call.workflow.html) |
+| 按时间顺序追踪 API 请求或交互 | `sequence` | `使用 archify 梳理这个 API 请求序列，包括响应和失败路径。` | [异步任务往返序列](https://tt-a1i.github.io/archify/gallery/artifacts/async-job-roundtrip.sequence.html) |
+| 跟踪数据经过生产者、转换、存储和消费者的过程 | `dataflow` | `使用 archify 梳理这条数据管线及其从源到目标的血缘。` | [事件流数据流](https://tt-a1i.github.io/archify/gallery/artifacts/event-stream.dataflow.html) |
+| 描述状态、重试、等待和终态 | `lifecycle` | `使用 archify 梳理这个生命周期，包括重试、等待和终态。` | [Agent 运行生命周期](https://tt-a1i.github.io/archify/gallery/artifacts/agent-run.lifecycle.html) |
+
 ### 从真实仓库读出来，不是只靠 Prompt 画出来
 
 [![根据公开仓库 mco-org/mco 生成的 MCO 运行时架构图](docs/assets/mco-runtime-share-card.png)](https://tt-a1i.github.io/archify/cases/mco-runtime.architecture.html?theme=dark&present=1#view=dispatch-path)
