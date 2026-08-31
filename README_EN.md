@@ -61,6 +61,18 @@ These are generated Archify artifacts, not product mockups. Click a frame to ope
 
 The [Proof Lab](https://tt-a1i.github.io/archify/gallery.html) contains all 11 checked-in scenarios, their JSON sources, named views, and validation receipts.
 
+## Choose by what you need to explain
+
+Pick your goal first, copy the prompt, then [install Archify](#quick-start) and open the linked verified example.
+
+| Your goal | Mode | Copyable prompt | Verified example |
+|---|---|---|---|
+| Explain how a repository or system fits together | `architecture` | `Use archify to map this repository's runtime architecture.` | [Production deployment](https://tt-a1i.github.io/archify/gallery/artifacts/production-deployment.architecture.html) |
+| Show an agent or operational process, including decisions and handoffs | `workflow` | `Use archify to map this agent workflow, including approvals, branches, and retries.` | [Agent tool-call workflow](https://tt-a1i.github.io/archify/gallery/artifacts/agent-tool-call.workflow.html) |
+| Trace an API request or interaction in time order | `sequence` | `Use archify to map this API request sequence, including responses and failure paths.` | [Async job round trip](https://tt-a1i.github.io/archify/gallery/artifacts/async-job-roundtrip.sequence.html) |
+| Follow data through producers, transforms, stores, and consumers | `dataflow` | `Use archify to map this data pipeline and its lineage from source to destination.` | [Event stream dataflow](https://tt-a1i.github.io/archify/gallery/artifacts/event-stream.dataflow.html) |
+| Describe states, retries, waits, and terminal outcomes | `lifecycle` | `Use archify to map this lifecycle, including retries, waits, and terminal states.` | [Agent run lifecycle](https://tt-a1i.github.io/archify/gallery/artifacts/agent-run.lifecycle.html) |
+
 ### A real repository, mapped from source
 
 [![MCO runtime architecture generated from the public mco-org/mco repository](docs/assets/mco-runtime-share-card.png)](https://tt-a1i.github.io/archify/cases/mco-runtime.architecture.html?theme=dark&present=1#view=dispatch-path)
