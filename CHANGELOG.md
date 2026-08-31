@@ -4,6 +4,9 @@ All notable changes are documented here. Format loosely follows [Keep a Changelo
 
 ## [Unreleased]
 
+### Added
+- **Traditional Chinese Viewer locale.** `meta.locale` also accepts `zh-TW`. The catalog is hand-authored rather than script-converted from `zh-CN`, so it resolves one-to-many mappings correctly (`复制` → `複製`, never `復制`) and uses Taiwan terminology instead of glyph-only conversion (`資料庫`, `雲端服務`, `訊息匯流排`, `匯出`, `剪貼簿`, `預設`, `語意`). `zh-CN` and `zh-TW` are never substituted for one another. Regression coverage asserts that no Simplified-only character survives in the `zh-TW` column and that it does not degrade into a copy of `zh-CN`.
+
 ## [2.16.0] — 2026-08-30
 
 ### Added
